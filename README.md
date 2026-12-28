@@ -24,9 +24,3 @@ This supports a **narrative review**. The 19 studies were **selected by the auth
 ## Supplementary search
 
 On 12 December 2026 a supplementary IEEE Xplore search (446 hits) was run **only to check coverage**. It was triaged with AI assistance, without independent human screening or full-text eligibility decisions, and was **not used to select the 19 studies**. The original search records for the first draft were not retained.
-
-## Licence and citation
-
-Licence: *[authors to choose, e.g. CC BY 4.0]*
-
-Citation: *[add after the paper is accepted]*
