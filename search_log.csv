@@ -1,0 +1,21 @@
+﻿Search evidence,Recorded value
+Date,2026-12-12
+Database,IEEE Xplore
+Query,"(""DataOps"" OR ""MLOps"" OR ""data pipeline"" OR ""CI/CD"") AND (""self-healing"" OR ""root cause analysis"" OR ""anomaly detection"" OR ""multi-agent"" OR ""agentic AI"" OR ""explainable AI"")"
+Filters,2024–2026; Conferences and Journals; no publisher restriction; All Results
+Search field,Earlier exported search: field not independently established. Repeated search on 12 Dec 2026: All Metadata explicitly selected (user confirmed); 446 hits. Matching counts do not prove identical record sets.
+Reported hits,446
+Exported records,446
+Search stage,Supplementary revision search; not original search.
+Source,Screenshot image(8).webp; five exports below.
+export2026.12.12-02.43.15.csv,100
+export2026.12.12-02.43.46.csv,100
+export2026.12.12-02.44.12.csv,100
+export2026.12.12-02.44.36.csv,100
+export2026.12.12-02.45.01.csv,46
+Screening status,AI-assisted triage; no independent human review or full-text eligibility established.
+Preliminary full-text recommendations,216
+Preliminary exclusions,185
+Uncertain,45
+Final study count,Not determined
+Screening method,"Lexical screening of exported abstracts for scope, AI method and operational terms, with selected contribution sentences checked. Same assistant reconciled disagreements and obvious lexical mismatches. Passes are not independent reviewers. Retracted articles/notices, unrelated applications and records without a demonstrated relevant operational contribution. Borderline records retained as uncertain."
